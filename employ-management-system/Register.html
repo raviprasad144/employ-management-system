@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Forms</title>
+    <style>
+        h3{
+            text-align: center;
+            color:chartreuse;
+        }
+
+        fieldset {
+            width: 30%;
+            padding: 20px;
+            margin: auto;
+            background: linear-gradient(45deg, blue,orange,red,yellow);
+            color: black;
+        }
+
+        td {
+            padding: 10px;
+            color:black;
+        }
+        a{
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+    <fieldset>
+    <form action="" method="">
+        <h3>EMPLOYEE MANAGEMENT SYSTEM</h3>
+        <table>
+            <!-- ROW1-->
+            <tr>
+                <td>
+                    <a href="about.html" target="-block">
+                        About
+                    </a>
+                </td>
+                <td>
+                    <a href="contact.html" target="-block">
+                        Contact
+                    </a>
+                </td>
+                <td>
+                    <a href="Login.html" target="-block">
+                        Login
+                    </a>
+                </td>
+                <td>
+                    <a href="Register.html" target="-block">
+                        Register
+                    </a>
+                </td>
+            </tr>
+    </table>
+        <h4>EMPLOYEE REGISTRATION FORM</h4>
+            <table>
+                <!-- ROW1-->
+                <tr>
+                    <td>
+                        Name:
+                    </td>
+                    <td>
+                        <input type="text" name="fname">
+                    </td>
+                </tr>
+                <!-- ROW2-->
+                <tr>
+                    <td>
+                        Password:
+                    </td>
+                    <td>
+                        <input type="password" name="psw">
+                    </td>
+                </tr>
+                <!-- ROW3-->
+                <tr>
+                    <td>
+                        Email ID
+                    </td>
+                    <td>
+                        <input type="email" name="uemail">
+                    </td>
+                </tr>
+                <!-- ROW4-->
+                <tr>
+                    <td>
+                        Gender
+                    </td>
+                    <td>
+                        <input type="radio" name="gender" placeholder="male">Male
+                        <input type="radio" name="gender" placeholder="famale">Female
+                    </td>
+                    <td>
+                    </td>
+                </tr>
+                <!-- ROW5-->
+                <tr>
+                    <td>
+                        Mobile Number
+                    </td>
+                    <td>
+                        <input type="tel" name="umobile">
+                    </td>
+                </tr>
+                <!-- ROW6-->
+                <tr>
+                    <td>
+                        Address
+                    </td>
+                    <td>
+                        <textarea cols="" rows="" name="uaddress"></textarea>
+                    </td>
+                    <td>
+                    </td>
+                </tr>
+                <!-- ROW15-->
+                <tr>
+                 <td> </td> 
+                    <td>
+                        <input type="submit" value="Register">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
+</body>
+
+</html>
